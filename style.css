@@ -1,0 +1,650 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    padding: 19px 68px;
+}
+
+.head {
+    background: url("images/main-img.png") center / cover no-repeat;
+    width: 100%;
+    height: 713px;
+    margin-bottom: 100px;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+    /* color: white; */
+}
+
+li {
+    list-style: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.logo-links-list {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-links-list a {
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+}
+
+#Home-link {
+    color: #E9BD8C;
+}
+
+@media (max-width: 800px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+.head-info {
+    margin-top: 159px;
+}
+
+.delicious {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #E9BD8C;
+}
+
+.sweet {
+    width: 424px;
+    height: 148px;
+    color: white;
+    font-family: "Sansita Swashed", system-ui;
+    margin-bottom: 70px;
+    font-size: 50px;
+}
+
+.head-btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.head-btn {
+    background-color: #933C24;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.head-btn:hover {
+    background-color: #67301f;
+}
+
+.head-btn:active {
+    transform: scale(0.95);
+}
+
+.head-link {
+    color: #E9BD8C;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.tp-prod {
+    font-family: "Sansita Swashed", system-ui;
+    text-align: center;
+    font-size: 50px;
+    color: black;
+    margin-bottom: 100px;
+}
+
+.cards1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.top-card {
+    background: url("images/cards-bg.png") center / cover no-repeat;
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px black;
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.top-card:hover {
+    box-shadow: 20px 20px 50px black;
+    transform: translateY(-1%);
+}
+
+
+.img-wrapp {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.top-card img {
+    width: 206px;
+    height: 203px;
+}
+
+.top-card p {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    width: 147px;
+}
+
+.top-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+
+}
+
+.inform-btn {
+    font-size: 18px;
+    border-radius: 50%;
+    width: 29px;
+    height: 29px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.add-btn {
+    background-color: #933C24;
+    color: white;
+    padding: 10px 15px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.add-btn:hover {
+    background-color: #67301f;
+}
+
+.add-btn:active {
+    transform: scale(0.95);
+}
+
+.top-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.top-card-descr {
+    padding: 18px 29px;
+}
+
+.learn-bg {
+    background: url("images/learn-img.png") center / cover no-repeat;
+    width: 100%;
+    height: 442px;
+    margin-top: 130px;
+}
+
+.learn {
+    text-align: center;
+    padding-top: 70px;
+}
+
+.learn h2 {
+    font-family: "Sansita Swashed", system-ui;
+    color: #933C24;
+    font-size: 50px;
+    width: 309px;
+    margin: 0 auto;
+    margin-bottom: 35px;
+}
+
+.learn p {
+    color: #5D5D5D;
+    width: 340px;
+    margin: 0 auto;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.learn-btn {
+    background-color: #933C24;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.learn-btn:hover {
+    background-color: #67301f;
+}
+
+.learn-btn:active {
+    transform: scale(0.95);
+}
+
+.explore {
+    text-align: center;
+    margin-top: 70px;
+}
+
+#cake-id {
+    text-decoration: underline #933C24 5px;
+}
+
+.explore h2 {
+    font-family: "Sansita Swashed", system-ui;
+    font-size: 50px;
+}
+
+.explore-nav-dv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 65px;
+}
+
+.explore-nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.explore-nav ul a {
+    font-family: "Poppins", sans-serif;
+    color: #5D5D5D;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.explore-cards-all {
+    margin-top: 70px;
+}
+
+.explore-cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.about-bg {
+    background: url("images/about-us-bg.png") center / cover no-repeat;
+    width: 100%;
+    height: 550px;
+    margin-top: 100px;
+    text-align: center;
+    padding: 110px;
+}
+
+.about-bg h2 {
+    font-family: "Sansita Swashed", system-ui;
+    font-size: 50px;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 45px;
+}
+
+.about-bg p {
+    color: #B9B9B9;
+    font-size: 24px;
+    width: 343px;
+    margin: 0 auto;
+    font-weight: 400;
+    margin-bottom: 55px;
+}
+
+.about-bg button {
+    background-color: #933C24;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.about-bg button:hover {
+    background-color: #67301f;
+}
+
+.about-bg button:active {
+    transform: scale(0.95);
+}
+
+.featured-div h2 {
+    font-family: "Sansita Swashed", system-ui;
+    font-size: 50px;
+    text-align: center;
+    color: black;
+    font-weight: 600;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.featured-cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.featured-descr {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-weight: 600;
+    font-size: 26px;
+    margin-top: 12px;
+}
+
+footer {
+    background: url("images/footer.png") center / cover no-repeat;
+    width: 100%;
+    min-height: 633px; /* Изменяем height на min-height */
+    padding-bottom: 50px; /* Добавляем отступ снизу */
+}
+
+.footer-up {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-logo {
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-links span {
+    color: #E9BD8D;
+    font-size: 20px;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+.footer-down {
+    display: flex;
+    flex-wrap: wrap; /* Добавляем перенос блоков */
+    gap: 40px; /* Отступ между колонками */
+    margin-top: 50px;
+}
+
+.footer-down a {
+    color: white;
+    font-size: 20px;
+}
+
+.footer-down h2 {
+    color: #E9BD8D;
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-about {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-explore {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-recent {
+    flex: 1;
+    min-width: 300px; /* Минимальная ширина блока */
+}
+
+.news {
+    display: flex;
+
+}
+
+.p1 {
+    font-size: 16px;
+    color: #E9BD8D;
+}
+
+.p2 {
+    font-size: 20px;
+    color: white;
+    margin-top: 10px;
+}
+
+.final-p {
+    text-align: center;
+    margin-top: 50px; /* Уменьшаем отступ */
+    color: #737373;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 0 20px;
+}
+
+
+/* Общие стили остаются прежними */
+
+/* ===== Адаптивные стили ===== */
+
+/* Для экранов до 1200px */
+@media (max-width: 1200px) {
+    .container {
+        padding: 19px 40px;
+    }
+
+    .cards1,
+    .explore-cards,
+    .featured-cards {
+        gap: 30px;
+    }
+}
+
+/* Для экранов до 992px (планшеты) */
+@media (max-width: 992px) {
+    .container {
+        padding: 19px 30px;
+    }
+
+    .head-info {
+        margin-top: 100px;
+    }
+
+    .sweet {
+        font-size: 40px;
+        width: 350px;
+        height: auto;
+    }
+
+    .cards1,
+    .explore-cards,
+    .featured-cards {
+        flex-wrap: wrap;
+    }
+
+    .top-card {
+        width: 280px;
+        height: 330px;
+    }
+
+    .footer-down {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}
+
+/* Для экранов до 768px */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo-links-list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .head-info {
+        margin-top: 70px;
+        text-align: center;
+    }
+
+    .sweet {
+        margin: 0 auto 50px;
+    }
+
+    .head-btns {
+        justify-content: center;
+    }
+
+    .tp-prod,
+    .explore h2,
+    .featured-div h2,
+    .about-bg h2 {
+        font-size: 40px;
+    }
+
+    .explore-nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .about-bg {
+        padding: 80px 20px;
+    }
+}
+
+/* Для экранов до 576px (мобильные) */
+@media (max-width: 576px) {
+    .container {
+        padding: 15px;
+    }
+
+    .head {
+        height: 600px;
+        margin-bottom: 50px;
+    }
+
+    .sweet {
+        font-size: 32px;
+        width: 100%;
+    }
+
+    .delicious {
+        font-size: 20px;
+    }
+
+    .head-btn,
+    .learn-btn,
+    .about-bg button {
+        padding: 12px 24px;
+    }
+
+    .top-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .learn h2 {
+        font-size: 36px;
+        width: 100%;
+    }
+
+    .learn p {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .about-bg p {
+        width: 100%;
+        font-size: 18px;
+    }
+
+}
+
+/* Для очень маленьких экранов */
+@media (max-width: 400px) {
+    .logo-links-list a {
+        font-size: 18px;
+    }
+
+    .head-btns {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .tp-prod,
+    .explore h2,
+    .featured-div h2,
+    .about-bg h2 {
+        font-size: 32px;
+    }
+}
+
+/* Адаптивные стили для футера */
+@media (max-width: 992px) {
+    footer {
+        min-height: auto;
+        padding-bottom: 80px; /* Увеличиваем для копирайта */
+    }
+    
+    .footer-down {
+        flex-direction: column;
+    }
+    
+    .footer-about, 
+    .footer-explore, 
+    .footer-recent {
+        width: 100%;
+    }
+}
+
